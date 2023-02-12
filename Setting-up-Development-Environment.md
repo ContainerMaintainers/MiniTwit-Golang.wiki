@@ -1,4 +1,4 @@
-### How to run in development environment:
+### How to set up development environment:
 ```bash
 git clone https://github.com/ContainerMaintainers/MiniTwit-Golang.git
 ```
